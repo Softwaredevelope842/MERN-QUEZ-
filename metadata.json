@@ -1,0 +1,6 @@
+{
+  "name": "QuizArena",
+  "description": "An immersive, fully interactive competitive quiz tournament platform with live play, real-time leaders, detailed profile performance analytics, and custom rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
